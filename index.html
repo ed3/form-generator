@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Generator</title>
+<link href="form.css" rel="stylesheet">
+</head>
+<body>
+<div class="sidebar">
+	<h3>Components</h3>
+	<div class="draggable" draggable="true" data-type="hidden">Hidden</div>
+	<div class="draggable" draggable="true" data-type="text">Text</div>
+	<div class="draggable" draggable="true" data-type="textarea">Textarea</div>
+	<div class="draggable" draggable="true" data-type="select">Select</div>
+	<div class="draggable" draggable="true" data-type="checkbox">Checkbox</div>
+	<div class="draggable" draggable="true" data-type="radio">Radio</div>
+	<div class="draggable" draggable="true" data-type="button">Button</div>
+</div>
+<div class="canvas" id="canvas">
+	<div style="display: flex;justify-content: space-between;align-items: center;margin-bottom:5px">
+		<button class="btn-success" id="form-config-btn">Form Settings</button>
+		<span id="form-details"></span>
+		<button class="btn-success" id="form-load-btn">Load Form</button>
+	</div>
+	<form id="dynamic-form" method="POST" action="" name="generated_form"></form>
+	<button class="btn btn-success" id="save-btn">Save</button>
+</div>
+<!-- Dialog Fields -->
+<div class="modal-overlay" id="options-modal">
+	<div class="modal">
+		<h3>Field Options</h3>
+		<div class="field-group">
+			<label for="modal-field-label">Label</label>
+			<input type="text" id="modal-field-label">
+		</div>
+		<div class="field-group">
+			<label for="modal-field-id">Type</label>
+			<select id="modal-field-type"></select>
+		</div>
+		<div class="field-group">
+			<label for="modal-field-id">ID</label>
+			<input type="text" id="modal-field-id">
+		</div>
+		<div class="field-group">
+			<label for="modal-field-name">Name</label>
+			<input type="text" id="modal-field-name">
+		</div>
+		<div class="field-group">
+			<label for="modal-field-class">Class</label>
+			<input type="text" id="modal-field-class">
+		</div>
+		<div class="field-group">
+			<label for="modal-field-value">Value</label>
+			<input type="text" id="modal-field-value">
+		</div>
+		<div class="field-group" id="placeholder-container">
+			<label for="modal-field-placeholder">Placeholder</label>
+			<input type="text" id="modal-field-placeholder">
+		</div>
+		<div class="modal-actions">
+			<button class="btn-delete" id="modal-delete-btn">Delete field</button>
+			<button class="btn-close" id="modal-save-btn">Apply</button>
+		</div>
+	</div>
+</div>
+<!-- Dialog Form -->
+<div class="modal-overlay" id="form-modal">
+	<div class="modal">
+		<h3>Form Settings</h3>
+		<div class="field-group">
+			<label for="form-method">Method:</label>
+			<select id="form-method">
+				<option value="POST">POST</option>
+				<option value="GET">GET</option>
+			</select>
+		</div>
+		<div class="field-group">
+			<label for="form-action">Action URL</label>
+			<input type="text" id="form-action">
+		</div>
+		<div class="field-group">
+			<label for="form-id">ID</label>
+			<input type="text" id="form-id">
+		</div>
+		<div class="field-group">
+			<label for="form-name">Name</label>
+			<input type="text" id="form-name">
+		</div>
+		<div class="field-group">
+			<label for="form-class">Class</label>
+			<input type="text" id="form-class">
+		</div>
+		<div class="modal-actions">
+			<div></div>
+			<button class="btn-close" id="form-apply-btn">Apply</button>
+		</div>
+	</div>
+</div>
+<script src="form.js"></script>
+</body>
+</html>
